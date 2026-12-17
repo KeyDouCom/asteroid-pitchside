@@ -1,0 +1,42 @@
+{
+  "id": "asteroid-football",
+  "type": "app",
+  "category": "daily",
+  "name": "Pitchside",
+  "author": "KeyDouCom",
+  "license": "GPL-3.0",
+  "source_url": "https://github.com/KeyDouCom/asteroid-pitchside",
+  "version": "v1.0.0",
+  "size_kb": 23,
+  "requires_bridge": false,
+  "icon": "https://raw.githubusercontent.com/KeyDouCom/asteroid-pitchside/main/screenshots/icon.png",
+  "description": "Live football scores, fixtures, league standings, and full Match Center (goals, cards, subs, stats & starting lineups) for AsteroidOS smartwatches. Covers Premier League, Champions League, Championship, FA Cup, La Liga, Bundesliga, Serie A, Ligue 1, and Scottish Premiership. Works over Watch Wi-Fi or automatically via AsteroidSync+ BLE Bridge — zero API keys required. Uses API provided by https://github.com/rezarahiminia/livescoreFootball.",
+  "changelog": "Initial release v1.0.0 — 9 competitions, Matchday & Standings views, full Match Center (Events, Stats, Starting XI), Wi-Fi & BLE Bridge support.",
+  "screenshots": [
+    "https://raw.githubusercontent.com/KeyDouCom/asteroid-pitchside/main/screenshots/games.png",
+    "https://raw.githubusercontent.com/KeyDouCom/asteroid-pitchside/main/screenshots/match-stats.png",
+    "https://raw.githubusercontent.com/KeyDouCom/asteroid-pitchside/main/screenshots/tables.png"
+  ],
+  "arch": {
+    "armv7l": {
+      "url": "https://github.com/KeyDouCom/asteroid-pitchside/releases/download/v1.0.0/asteroid-pitchside-armv7.tar.gz",
+      "sha256": "0856b32843db1a46cbbae17b72236da7ff4bae5b8636bc13b69b587a2a6f7d5f"
+    }
+  },
+  "install": {
+    "check_path": "/usr/bin/asteroid-football",
+    "systemd_user_service": "",
+    "files": [
+      {
+        "src": "asteroid-football",
+        "dest": "/usr/bin/asteroid-football",
+        "chmod": "755"
+      },
+      {
+        "src": "asteroid-football.desktop",
+        "dest": "/usr/share/applications/asteroid-football.desktop",
+        "chmod": "644"
+      }
+    ]
+  }
+}

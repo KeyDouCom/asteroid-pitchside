@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Categories=Applications;
+Exec=asteroid-football
+Icon=ios-football
+X-Asteroid-Center-Color=#18364A
+X-Asteroid-Outer-Color=#070D17
+Name=Pitchside
